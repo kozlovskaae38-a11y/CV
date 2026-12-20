@@ -1,0 +1,35 @@
+{ 
+    "name" : "Yelizaveta Kazlouskaya", 
+    "phoneNumber" : "+375293022287",
+    "email" : "kozlovskaae38@gmail.com",
+    "linkedIn" : "https://www.linkedin.com/in/yelizaveta-kazlouskaya-6523a8442?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "experience" : [
+	        {"company" : "RMP Universal" ,
+			"position" : "Storekeeper" ,
+			"responsibilities": "Receiving goods, storage, and issuing to the production floor" ,
+			"range" : "5th grade"}
+			] ,
+    "educatior" : [
+	       {"name" : "Kopyl State College" ,
+		   "specialization" : "Operational activities in logistics" ,
+		   "graduationYear" : 2025} 
+		   ] ,
+    "location" : "Soligorsk" ,
+    "porfolio" : "https://myporfolio.com" ,
+    "courses" : [
+	       {"name" : "LLC European Software Development Center" ,
+		   "specialization" : "Software Testing Engineer. Basic Level" ,
+		   "graduationYear" : 2026} ,
+		   
+		   {"name" : "LLC European Software Development Center" ,
+		   "specialization" : "Software Testing: Professional Level" ,
+		   "graduationYear" : "to this day"}
+		   ] ,
+    "languages" : [
+	       {"name" : "russian" ,
+		   "level": "native"} ,
+		   
+		   "name" : "english" ,
+		   "level": "A2"
+		   ]
+}
